@@ -1,0 +1,21 @@
+{
+  "fold": 3,
+  "seed": 45,
+  "model_path": "models/fold_3/ckd_dqn_model.pth",
+  "preprocessor_path": "models/fold_3/fold_preprocessor.pkl",
+  "state_dim": 135,
+  "train_patients": 3095,
+  "val_patients": 774,
+  "mean_reward": 0.5170890224700683,
+  "std_reward": 3.1056753846251297,
+  "min_reward": -20.0,
+  "max_reward": 5.199999809265137,
+  "mean_episode_length": 5.195090439276486,
+  "val_mean_predicted_q": 11.705940246582031,
+  "val_mean_physician_q": 10.830718994140625,
+  "val_q_advantage": 0.8752211332321167,
+  "val_policy_concordance_pct": 54.762496891320566,
+  "final_100_train_mean_q": 12.252088184356689,
+  "total_steps": 10000,
+  "gradient_steps": 10000
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or pretrained models, please cite our study."
+title: "Offline deep reinforcement learning of dynamic treatment policies for chronic kidney disease from retrospective longitudinal electronic health records"
+type: software
+repository-code: "https://github.com/wujingyipku/DRL-CKDCare"
+license: MIT
+keywords:
+  - chronic kidney disease
+  - offline reinforcement learning
+  - conservative Q-learning
+  - double deep Q-network
+  - electronic health records
+  - clinical decision support
+version: "1.0.0"
+date-released: "2026-12-22"

@@ -1,0 +1,38 @@
+# Private / patient-level EHR data (NEVER commit due to IRB & privacy restrictions)
+data/*.csv
+data/*.xlsx
+data/*.RData
+data/*.rds
+!data/README.md
+
+# Demo output
+output/evaluation/demo_predictions.csv
+
+# Intermediate patient-level processed & evaluation artifacts
+output/processed/*.csv
+output/processed/*.npy
+!output/processed/features_list.json
+
+output/training/fold_assignments.csv
+output/training/training_details*.csv
+output/evaluation/policy_analysis.csv
+output/evaluation/Table_2.*
+supplementary_analyses/**/*.csv
+supplementary_analyses/**/*.npz
+supplementary_analyses/**/*.pdf
+supplementary_analyses/**/*.png
+
+# Keep released 5-fold pretrained model weights & fold-isolated preprocessors
+!models/
+!models/fold_*/
+!models/fold_*/ckd_dqn_model.pth
+!models/fold_*/fold_preprocessor.pkl
+
+# Python & R runtime caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Rhistory
+.RData
+.DS_Store
+*.log
